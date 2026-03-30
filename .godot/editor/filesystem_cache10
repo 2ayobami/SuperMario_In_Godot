@@ -1,0 +1,107 @@
+72322a848ab928aa5c89f0cb78209805
+::res://::1774912681
+export_presets.cfg::TextFile::-1::1774280704::0::1::::<><><>0<>0<><>::
+::res://Assets/::1774912110
+SMB_NES_World_1-1_Map.png::CompressedTexture2D::4430498051082438344::1774280704::1774912682::1::::<><><>0<>0<>ad77ed3fa40cf5bd05920e3eb5177adb<>res://.godot/imported/SMB_NES_World_1-1_Map.png-f8bc8e7cac8b80b6b61925fb1649d868.ctex::
+::res://Assets/Font/::1774912110
+Super Mario Bros. NES.ttf::FontFile::8619662810000484063::1774280704::1774912682::1::::<><><>0<>0<>668fec452c728ea1eccfe5a607b8a961<>res://.godot/imported/Super Mario Bros. NES.ttf-1e9bc06f8c3c49549a5a3ef6df799d27.fontdata::
+::res://Assets/Spritesheets/::1774911716
+::res://Assets/Spritesheets/Enemies/::1774912110
+body_collision.tres::RectangleShape2D::5204420079194031913::1774280704::0::1::::<><><>0<>0<><>::
+Enemies.png::CompressedTexture2D::8636742878921609814::1774280704::1774912682::1::::<><><>0<>0<>d0fa31521bc886230bacb19c698724d2<>res://.godot/imported/Enemies.png-0ecafb050c5da671ce2f1ded8760c9e6.ctex::
+NES - Enemies.png::CompressedTexture2D::4908588512689134837::1774280704::1774912682::1::::<><><>0<>0<>f1fba408809683d48005bb12422b7260<>res://.godot/imported/NES - Enemies.png-df79fc5498f927eb487ad5cfa29f2390.ctex::
+NES - Super Mario Bros - Enemies & Bosses.png::CompressedTexture2D::5735115733745288266::1774280704::1774912682::1::::<><><>0<>0<>5dd46b643418956871b2b558f1fd3227<>res://.godot/imported/NES - Super Mario Bros - Enemies & Bosses.png-f059a3be4d123eec8f8ff46aecfa9416.ctex::
+shell_collision.tres::RectangleShape2D::4237031582078132047::1774280704::0::1::::<><><>0<>0<><>::
+::res://Assets/Spritesheets/HUD/::1774912110
+amount_symbol.png::CompressedTexture2D::8634823090549832169::1774280704::1774912682::1::::<><><>0<>0<>816fa5c9909ae09b210c5b01d80d1948<>res://.godot/imported/amount_symbol.png-e77b4485f5bda6cfce980c545bab86d6.ctex::
+coins.tres::AnimatedTexture::2616396239340104737::1774280704::0::1::::<><><>0<>0<><>::uid://b0djjajq5pu86::::res://Assets/Spritesheets/HUD/hud_coin_1.png<>uid://c3pc1irovmr6x::::res://Assets/Spritesheets/HUD/hud_coin_2.png<>uid://pxxetoi2tqea::::res://Assets/Spritesheets/HUD/hud_coin_3.png
+HUD Elements.png::CompressedTexture2D::2858791742822468858::1774280704::1774912682::1::::<><><>0<>0<>d2e4298468fe865c16355de2a4a8dafc<>res://.godot/imported/HUD Elements.png-b8aa0f939108310fcc30548de533d72b.ctex::
+hud_coin_1.png::CompressedTexture2D::4147897447657042665::1774280704::1774912682::1::::<><><>0<>0<>4037391faf6f4a472391b43e1902b93a<>res://.godot/imported/hud_coin_1.png-fe7f8e39349e2b7e72df99931a08c1b1.ctex::
+hud_coin_2.png::CompressedTexture2D::6769262967302193321::1774280704::1774912682::1::::<><><>0<>0<>534278fda3e61e9f3102932241ad74b2<>res://.godot/imported/hud_coin_2.png-a9424fa448bdf0a1afb95d31cec7cb21.ctex::
+hud_coin_3.png::CompressedTexture2D::1101717996894353296::1774280704::1774912682::1::::<><><>0<>0<>b167cfdba9435bbeacf3b0510b846cc8<>res://.godot/imported/hud_coin_3.png-e36b65aea1c3ef1b3f0efe65a146e8cd.ctex::
+hud_underground_coin_1.png::CompressedTexture2D::8144102627525056407::1774280704::1774912682::1::::<><><>0<>0<>0a7f72f9b53b0e31c231aa36e1308141<>res://.godot/imported/hud_underground_coin_1.png-d0ae1cf8ffe511bb276453860010a146.ctex::
+hud_underground_coin_2.png::CompressedTexture2D::4895748683009009962::1774280704::1774912682::1::::<><><>0<>0<>ff0668b85303561b0796f542e3572c39<>res://.godot/imported/hud_underground_coin_2.png-1badaf977aa66ba66f16d555c32abaaa.ctex::
+hud_underground_coin_3.png::CompressedTexture2D::3733238971617992656::1774280704::1774912682::1::::<><><>0<>0<>399e5bd358dbd34c1f6a727ad3481d85<>res://.godot/imported/hud_underground_coin_3.png-3a8890c97b81479fc3d0bee4e774e9f6.ctex::
+transition_coin.png::CompressedTexture2D::1187611316046638542::1774280704::1774912682::1::::<><><>0<>0<>27ab33fe0fcfb7ad8f5db2ff2148870a<>res://.godot/imported/transition_coin.png-1419f4bfa7e325b4a657968bad63086f.ctex::
+underground_coins.tres::AnimatedTexture::5318622137681683283::1774280704::0::1::::<><><>0<>0<><>::uid://dobcgesyo6rwp::::res://Assets/Spritesheets/HUD/hud_underground_coin_1.png<>uid://cb0sja7pckb7w::::res://Assets/Spritesheets/HUD/hud_underground_coin_2.png<>uid://btgn5u5qmrals::::res://Assets/Spritesheets/HUD/hud_underground_coin_3.png
+::res://Assets/Spritesheets/Items/::1774912110
+coins.png::CompressedTexture2D::5573081766016871986::1774280704::1774912682::1::::<><><>0<>0<>0328ba9f7164df7b1dd397bd0052b66d<>res://.godot/imported/coins.png-a2529240bd8aedd5e4fb68b61a010834.ctex::
+debris1.png::CompressedTexture2D::2052671760339844145::1774280704::1774912682::1::::<><><>0<>0<>d8199406e004da220392cb37d29d5bec<>res://.godot/imported/debris1.png-67698594c085dda1edf822a13c9f07dd.ctex::
+fireballs.png::CompressedTexture2D::178388268792971560::1774280704::1774912682::1::::<><><>0<>0<>14aa66ccf460568e82fc753780df97ee<>res://.godot/imported/fireballs.png-6e649d917adb4968252bb19bedd8ddd0.ctex::
+items.png::CompressedTexture2D::764276359401472196::1774280704::1774912682::1::::<><><>0<>0<>ca5184d55f727eb54009045ce6b63648<>res://.godot/imported/items.png-2378d7f886a8a04dd169c99fd33baa8d.ctex::
+NES - Coins.png::CompressedTexture2D::6217238166273232481::1774280704::1774912682::1::::<><><>0<>0<>bb48b59bf580d971b90f02eea15ca37a<>res://.godot/imported/NES - Coins.png-1e8bd49e7761c201e2856e37cbecf6cc.ctex::
+NES - Super Mario Bros - Items Objects and NPCs.png::CompressedTexture2D::2183438978763897655::1774280704::1774912682::1::::<><><>0<>0<>e8f097842b3feeb7dadf1a31dceee63d<>res://.godot/imported/NES - Super Mario Bros - Items Objects and NPCs.png-cfd5ba6a864f033e894204e09305b9da.ctex::
+::res://Assets/Spritesheets/Menu/::1774912110
+copyright_symbol.png::CompressedTexture2D::645303810638451773::1774280704::1774912682::1::::<><><>0<>0<>4f167c37fd181dc08f9119e2ed218013<>res://.godot/imported/copyright_symbol.png-21af2ee03bade8a70ff7991380bf85b7.ctex::
+cursor_symbol.png::CompressedTexture2D::3546049963293858584::1774280704::1774912682::1::::<><><>0<>0<>ba3f858bca5976e6c62cda8e47f93745<>res://.godot/imported/cursor_symbol.png-c75a0e7d831b8bc4da7ab85cf93edeba.ctex::
+titlecard.png::CompressedTexture2D::4724400746692475219::1774280704::1774912682::1::::<><><>0<>0<>03ef26092d2fa9f14a472a19b3d19547<>res://.godot/imported/titlecard.png-0297bcfa1f15105ffac352e9340dc6d4.ctex::
+::res://Assets/Spritesheets/Player/::1774912110
+big_mario.png::CompressedTexture2D::3232400973208198923::1774280704::1774912682::1::::<><><>0<>0<>cae57b2418e7e65968ee1f9549908d7b<>res://.godot/imported/big_mario.png-7fa40b0b5103ec4b07f5d0a047403aac.ctex::
+big_mario_tileset.png::CompressedTexture2D::2044182163234319617::1774280704::1774912682::1::::<><><>0<>0<>c3717a1ced02d9a2cd9d7a47bb7db93c<>res://.godot/imported/big_mario_tileset.png-8ea1b7cc501bb2430829704cbfa2f78a.ctex::
+fire_mario.png::CompressedTexture2D::1634651693234453316::1774280704::1774912682::1::::<><><>0<>0<>d9de9bd569633d65870643686b84d266<>res://.godot/imported/fire_mario.png-2961e2b53e3f7f3979ba9183a02c0b74.ctex::
+fire_mario_tileset.png::CompressedTexture2D::573268137199991316::1774280704::1774912682::1::::<><><>0<>0<>249faa4fcc344ebdf5139e730e0e8d30<>res://.godot/imported/fire_mario_tileset.png-3e4a2929639322288a268d477cb4926c.ctex::
+grow_animation.png::CompressedTexture2D::3992240659024129068::1774280704::1774912682::1::::<><><>0<>0<>bcf4cce3fd3d9d503c2bb97b19abb24e<>res://.godot/imported/grow_animation.png-871d943019f3f4adc91086a561892c9a.ctex::
+grow_animation_tileset.png::CompressedTexture2D::1840937975137392397::1774280704::1774912682::1::::<><><>0<>0<>83d7c9650a35e8ea47115de8ea5f0d65<>res://.godot/imported/grow_animation_tileset.png-d272db29b933403f50bb8f276a279ba1.ctex::
+small_collisionshape.tres::RectangleShape2D::5293743276171165431::1774280704::0::1::::<><><>0<>0<><>::
+small_mario.png::CompressedTexture2D::3326037341085574159::1774280704::1774912682::1::::<><><>0<>0<>07050d9660428d44274c4fa2b710eb9e<>res://.godot/imported/small_mario.png-580f2aa3b6677f0229ac09332b0b8b22.ctex::
+small_mario_tileset.png::CompressedTexture2D::4078075292654184631::1774280704::1774912682::1::::<><><>0<>0<>2684c6be87620196676097e681047ddd<>res://.godot/imported/small_mario_tileset.png-097c5132c743f1be0e9f33775bb726c1.ctex::
+::res://Assets/Tilemap/::1774912110
+background.png::CompressedTexture2D::5574069913468676158::1774280704::1774912682::1::::<><><>0<>0<>7ba6061ee945e426594ca815a571ea29<>res://.godot/imported/background.png-553181958cf75bd952da1282985438d9.ctex::
+brick.png::CompressedTexture2D::3430304576148400826::1774280704::1774912682::1::::<><><>0<>0<>b3739f07845a2b8de3f89805978ce17a<>res://.godot/imported/brick.png-03b293049369b15040506f519ab5b6c0.ctex::
+castle.png::CompressedTexture2D::4429562214148861064::1774280704::1774912682::1::::<><><>0<>0<>4042ff2a4aa4fed48f995b2d695bb0bf<>res://.godot/imported/castle.png-89c50e965e729942a359baea2af3f70c.ctex::
+flag.png::CompressedTexture2D::2343172938343316003::1774280704::1774912682::1::::<><><>0<>0<>19afe2a13abe6634d735c9cc231e8dad<>res://.godot/imported/flag.png-556371a3e5fd50acfaf25b2e1ea04d36.ctex::
+flagpole.png::CompressedTexture2D::6392453365027132106::1774280704::1774912682::1::::<><><>0<>0<>988ee1e2e175b26ed3885a0337702266<>res://.godot/imported/flagpole.png-fe1937763fb3cb34688884f160911acf.ctex::
+hitblock.png::CompressedTexture2D::6350363006312471966::1774280704::1774912682::1::::<><><>0<>0<>75b5a5529f14dc65068e8edde0fcd83f<>res://.godot/imported/hitblock.png-5fecbcc87a4123e6f33fd632a5896f3b.ctex::
+mario_tileset.png::CompressedTexture2D::2722624138951760478::1774280704::1774912682::1::::<><><>0<>0<>d2e58c01af2d9274c3cd07546fbb7537<>res://.godot/imported/mario_tileset.png-1249c727ee2accecee89c205386aba94.ctex::
+mario_tileset_background.png::CompressedTexture2D::1362800060936961363::1774280704::1774912682::1::::<><><>0<>0<>93031d465225294ae4b4901522b1d7d2<>res://.godot/imported/mario_tileset_background.png-bbfd1a7ad2dc5a5a28f576fb7821bdcc.ctex::
+tilemap.png::CompressedTexture2D::374367260274398040::1774280704::1774912682::1::::<><><>0<>0<>8b06dddb1980ff7d8451fc0b913dfc05<>res://.godot/imported/tilemap.png-e11690f56d93b402633ddfc665161690.ctex::
+tileset.tres::TileSet::881923518043931636::1774300372::0::1::::<><><>0<>0<><>::uid://fll1k3qjpke7::::res://Assets/Tilemap/tilemap.png<>uid://tlyrsksw7fd5::::res://Scenes/Assets/QuestionBlock.tscn<>uid://8qekwqc607lh::::res://Scenes/Assets/Brick.tscn<>uid://br5modfry4onb::::res://Scenes/Assets/Coin.tscn
+::res://Scenes/::1774911716
+::res://Scenes/Assets/::1774911716
+BaseBlock.tscn::PackedScene::2501535960482444282::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Assets/BaseBlock.gd<>uid://b1t2vu2ju11ie::::res://Scenes/Assets/collision.tres<>uid://cwqfsy4evya3w::::res://Assets/Tilemap/hitblock.png
+Brick.tscn::PackedScene::2349523790394030965::1774280704::0::1::::<><><>0<>0<><>::uid://bbv06xfc0mn0e::::res://Scenes/Assets/BaseBlock.tscn<>res://Scripts/Assets/Brick.gd<>uid://bo4wu6fv0sohu::::res://Assets/Tilemap/brick.png
+Castle.tscn::PackedScene::6814191460832233131::1774280704::0::1::::<><><>0<>0<><>::uid://b4dyiilhlprsy::::res://Assets/Tilemap/castle.png
+Coin.tscn::PackedScene::3642316129289014203::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Assets/coin.gd<>uid://fll1k3qjpke7::::res://Assets/Tilemap/tilemap.png
+collision.tres::RectangleShape2D::4252231748699196012::1774280704::0::1::::<><><>0<>0<><>::
+Flagpole.tscn::PackedScene::8389873958975522174::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Assets/flagpole.gd<>uid://cxcs1js6qf5nq::::res://Assets/Tilemap/flagpole.png<>uid://8nbylv2k3syl::::res://Assets/Tilemap/flag.png<>uid://mthffehutx77::::res://Assets/Tilemap/tileset.tres
+PipeEntrance.tscn::PackedScene::1174228413906833416::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Assets/pipe_entrance.gd
+Points_Animation.tscn::PackedScene::125255163822625927::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Assets/Points_Animation.gd<>uid://du2ot7yv563lb::::res://Assets/Font/Super Mario Bros. NES.ttf
+QuestionBlock.tscn::PackedScene::1357784712456898616::1774280704::0::1::::<><><>0<>0<><>::uid://bbv06xfc0mn0e::::res://Scenes/Assets/BaseBlock.tscn<>res://Scripts/Assets/QuestionBlock.gd<>uid://fll1k3qjpke7::::res://Assets/Tilemap/tilemap.png
+::res://Scenes/Enemies/::1774911716
+Goomba.tscn::PackedScene::458394987599751192::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Enemies/Goomba.gd<>uid://dvbx5m0dbvjvq::::res://Assets/Spritesheets/Enemies/Enemies.png
+Koopa.tscn::PackedScene::4205878221820413119::1774280704::0::1::::<><><>0<>0<><>::uid://dvbx5m0dbvjvq::::res://Assets/Spritesheets/Enemies/Enemies.png<>res://Scripts/Enemies/Koopa.gd<>uid://cgfcbkkqqaemb::::res://Assets/Spritesheets/Enemies/body_collision.tres
+::res://Scenes/Global/::1774911716
+AudioManager.tscn::PackedScene::8412075578083837031::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Global/audio_manager.gd<>uid://c3eqwfoo5ycwp::::res://Assets/Audio/Music/Ground Theme.mp3<>uid://de2aehp2jmrp3::::res://Assets/Audio/SFX/pause.wav<>uid://8o0ford4by0h::::res://Assets/Audio/Music/Lost a Life.mp3
+::res://Scenes/Levels/::1774912312
+HUD.tscn::PackedScene::880991042831816651::1774280704::0::1::::<><><>0<>0<><>::uid://du2ot7yv563lb::::res://Assets/Font/Super Mario Bros. NES.ttf<>uid://dva1jlukfum5n::::res://Assets/Spritesheets/HUD/amount_symbol.png<>uid://bdjnwtmcb0bd6::::res://Assets/Spritesheets/HUD/coins.tres<>uid://q6j1xki25ax7::::res://Assets/Spritesheets/HUD/transition_coin.png
+level1.tscn::PackedScene::146187290496448053::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Global/level_status.gd<>res://Scripts/Global/pause_manager.gd<>uid://ms018t8pkpdj::::res://Scenes/Levels/HUD.tscn<>uid://gsbx0o2gc337::::res://Scenes/Enemies/Goomba.tscn<>uid://qy2mug80slme::::res://Scenes/Assets/PipeEntrance.tscn<>uid://dx5yq1pp8m80j::::res://Scenes/Player/player.tscn<>uid://b4efwj4uqvvee::::res://Assets/SMB_NES_World_1-1_Map.png<>uid://mthffehutx77::::res://Assets/Tilemap/tileset.tres<>uid://tlyrsksw7fd5::::res://Scenes/Assets/QuestionBlock.tscn<>uid://c4c30c5i1vckh::::res://Scenes/Assets/Castle.tscn<>uid://cloed8mhveves::::res://Assets/Tilemap/background.png<>uid://drsd87ckggixa::::res://Scenes/Assets/Flagpole.tscn<>uid://b06mg1884gmqp::::res://Scenes/Enemies/Koopa.tscn
+Transition.tscn::PackedScene::6324101211955319613::1774909461::0::1::::<><><>0<>0<><>::res://Scripts/Levels/transition.gd<>uid://ms018t8pkpdj::::res://Scenes/Levels/HUD.tscn<>uid://dva1jlukfum5n::::res://Assets/Spritesheets/HUD/amount_symbol.png<>uid://bnnfl4r0r140j::::res://Assets/Spritesheets/Player/small_mario.png<>uid://du2ot7yv563lb::::res://Assets/Font/Super Mario Bros. NES.ttf
+::res://Scenes/Player/::1774911716
+menu_player.tscn::PackedScene::7126224856602313443::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Player/menu_player.gd<>uid://bydpklyp6l36b::::res://Assets/Spritesheets/Player/small_mario_tileset.png
+player.tscn::PackedScene::8837023957410025839::1774280704::0::1::::<><><>0<>0<><>::res://Scripts/Player/player.gd<>uid://cholgcfg078c6::::res://Assets/Spritesheets/Player/small_collisionshape.tres<>uid://4ehm8dhl5tsr::::res://Assets/Spritesheets/Player/big_mario_tileset.png<>uid://bydpklyp6l36b::::res://Assets/Spritesheets/Player/small_mario_tileset.png<>uid://1h08kjysv75j::::res://Assets/Spritesheets/Player/grow_animation_tileset.png
+::res://Scripts/::1774911717
+::res://Scripts/Assets/::1774911716
+BaseBlock.gd::GDScript::1829268297161772101::1774280752::0::1::::BaseBlock<>StaticBody2D<><>0<>0<><>::
+Brick.gd::GDScript::1163907964418127786::1774280742::0::1::::<>BaseBlock<><>0<>0<><>::
+coin.gd::GDScript::254525234809166903::1774280704::0::1::::<>Area2D<><>0<>0<><>::
+flagpole.gd::GDScript::1751113444713862325::1774280704::0::1::::<>Node2D<><>0<>0<><>::
+pipe_entrance.gd::GDScript::89570331562392578::1774280704::0::1::::Pipe_Entrance<>Area2D<><>0<>1<><>::
+Points_Animation.gd::GDScript::1212631930461859946::1774280704::0::1::::<>Label<><>0<>0<><>::
+QuestionBlock.gd::GDScript::3444357418170902191::1774280772::0::1::::<>BaseBlock<><>0<>0<><>::
+::res://Scripts/Enemies/::1774911716
+Enemy.gd::GDScript::2351065178699945584::1774280704::0::1::::Enemy<>CharacterBody2D<><>0<>0<><>::
+Goomba.gd::GDScript::3289376416207058739::1774280704::0::1::::<>Enemy<><>0<>0<><>::
+Koopa.gd::GDScript::2757330431629717519::1774280704::0::1::::<>Enemy<><>0<>0<><>::
+::res://Scripts/Global/::1774912472
+audio_manager.gd::GDScript::7951581648420651430::1774909434::0::1::::<>Node<><>0<>0<><>::
+game.gd::GDScript::4334155414223527124::1774912472::0::1::::<>Node2D<><>0<>0<><>::
+level_status.gd::GDScript::5198251050536573338::1774909445::0::1::::<>Node2D<><>0<>0<><>::
+pause_manager.gd::GDScript::710361899672315379::1774280704::0::1::::<>Node<><>0<>0<><>::
+physics.gd::GDScript::8328620402951121214::1774280704::0::1::::<>Node<><>0<>0<><>::
+::res://Scripts/Levels/::1774911717
+main_menu.gd::GDScript::8215882826596234873::1774280704::0::1::::<>Node2D<><>0<>0<><>::
+menu_cursor.gd::GDScript::8860365819024795253::1774280704::0::1::::<>TextureRect<><>0<>0<><>::
+transition.gd::GDScript::2459162712942059624::1774280704::0::1::::<>Control<><>0<>0<><>::
+::res://Scripts/Player/::1774912219
+menu_player.gd::GDScript::146102456292472537::1774280704::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.gd::GDScript::5159998287397655644::1774912219::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
